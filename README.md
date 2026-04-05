@@ -1,0 +1,1 @@
+# wiki-editor-url-whitelist
